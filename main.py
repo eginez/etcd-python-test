@@ -21,7 +21,7 @@ def _main(num: int):
 
 
 if __name__ == "__main__":
-    pool = ProcessPoolExecutor()
-    futs = [pool.submit(_main, i) for i in range(NUM_PROC)]
-    done, not_done = concurrent.futures.wait(futs)
+    with ProcessPoolExecutor() as pool:
+        futs = [pool.submit(_main, i) for i in range(NUM_PROC)]
+        done, not_done = concurrent.futures.wait(futs)
     print(f"Ending with completed {len(done)}  and not completed {len(not_done)}")
