@@ -1,0 +1,6 @@
+etcd3 @ git+ssh://git@github.com/kragniz/python-etcd3.git@e58a899579ba416449c4e225b61f039457c8072a
+grpcio==1.76.0
+protobuf==6.33.1
+six==1.17.0
+tenacity==9.1.2
+typing_extensions==4.15.0
